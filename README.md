@@ -24,3 +24,5 @@ A **10-in-1 interactive investing and trading dashboard** built with **Streamlit
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+
+Built for educational and quantitative learning purposes only. Not investment advice.
